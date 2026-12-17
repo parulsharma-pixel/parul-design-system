@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { MoonIcon, SunIcon, SparklesIcon, PlusIcon, InfoIcon, CircleAlertIcon, CircleCheckIcon, TriangleAlertIcon, ArrowRightIcon, Trash2Icon } from "lucide-react";
 import tokens from "../../tokens/tokens.json";
 import {
@@ -21,6 +21,29 @@ export function App() {
 
   const groups = [...new Set(tokens.theme.map((j) => j.group))];
 
+  // Which section is on screen now: the last one whose top has passed under the header.
+  const [active, setActive] = useState(() => location.hash.slice(1) || slug(SECTIONS[0]));
+  const lockUntil = useRef(0);
+  useEffect(() => {
+    const onScroll = () => {
+      if (Date.now() < lockUntil.current) return;
+      let current = slug(SECTIONS[0]);
+      for (const s of SECTIONS) {
+        const el = document.getElementById(slug(s));
+        if (el && el.getBoundingClientRect().top <= 120) current = slug(s);
+      }
+      if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 4) current = slug(SECTIONS[SECTIONS.length - 1]);
+      setActive(current);
+    };
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+  // Keep the highlighted item visible inside the menu.
+  useEffect(() => {
+    document.querySelector(`[data-nav="${active}"]`)?.scrollIntoView({ block: "nearest" });
+  }, [active]);
+
   return (
     <div className="min-h-screen">
       <Toaster />
@@ -40,7 +63,17 @@ export function App() {
       <div className="mx-auto flex max-w-[1120px] gap-48 px-24">
         <nav className="sticky top-64 hidden h-[calc(100vh-64px)] w-[180px] shrink-0 flex-col gap-2 overflow-y-auto py-48 md:flex">
           {SECTIONS.map((s) => (
-            <a key={s} href={`#${slug(s)}`} className="rounded-md px-8 py-6 type-body text-muted-foreground hover:bg-accent hover:text-accent-foreground">
+            <a
+              key={s}
+              href={`#${slug(s)}`}
+              data-nav={slug(s)}
+              aria-current={active === slug(s) ? "location" : undefined}
+              onClick={() => {
+                setActive(slug(s));
+                lockUntil.current = Date.now() + 800; // let the jump finish before scroll tracking takes over
+              }}
+              className="relative rounded-md py-6 pr-8 pl-12 type-body text-muted-foreground transition-colors hover:bg-accent hover:text-accent-foreground aria-[current=location]:bg-sidebar-accent aria-[current=location]:font-medium aria-[current=location]:text-sidebar-accent-foreground aria-[current=location]:before:absolute aria-[current=location]:before:inset-y-8 aria-[current=location]:before:left-0 aria-[current=location]:before:w-2 aria-[current=location]:before:rounded-full aria-[current=location]:before:bg-sidebar-primary"
+            >
               {s}
             </a>
           ))}
