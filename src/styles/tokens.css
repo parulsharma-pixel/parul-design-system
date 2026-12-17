@@ -1,0 +1,424 @@
+/* GENERATED from tokens/tokens.json by scripts/build-tokens.mjs. Do not edit by hand. */
+
+/* ---------- Primitives (Figma collection: Primitives) ---------- */
+:root {
+  --neutral-0: #FFFFFF;
+  --neutral-50: #FAF9F6;
+  --neutral-100: #F2F0EC;
+  --neutral-200: #DEDAD5;
+  --neutral-300: #B9B7B3;
+  --neutral-400: #A19E9A;
+  --neutral-500: #898581;
+  --neutral-600: #65635F;
+  --neutral-700: #4C4A47;
+  --neutral-800: #343331;
+  --neutral-850: #252422;
+  --neutral-900: #1B1A19;
+  --neutral-950: #121110;
+  --ember-50: #FEF2EE;
+  --ember-100: #FED8C8;
+  --ember-200: #FFC5B1;
+  --ember-300: #FF9A6B;
+  --ember-400: #FF6F38;
+  --ember-500: #E35413;
+  --ember-600: #CD4001;
+  --ember-700: #9F3603;
+  --ember-800: #7C2801;
+  --ember-900: #5E1D01;
+  --ember-950: #442012;
+  --red-50: #FFF2F0;
+  --red-100: #FEE0DC;
+  --red-200: #FEC4BC;
+  --red-300: #FE9C91;
+  --red-400: #F97770;
+  --red-500: #E94740;
+  --red-600: #CC2827;
+  --red-700: #AC1A1C;
+  --red-800: #861213;
+  --red-900: #650E0E;
+  --red-950: #460A09;
+  --green-50: #E9FBEC;
+  --green-100: #D0F2D6;
+  --green-200: #AAE5B5;
+  --green-300: #7BD28E;
+  --green-400: #50BB6D;
+  --green-500: #32A155;
+  --green-600: #0E8C41;
+  --green-700: #037132;
+  --green-800: #035725;
+  --green-900: #01421A;
+  --green-950: #032D11;
+  --amber-50: #FFF4E3;
+  --amber-100: #FDE4BF;
+  --amber-200: #F7CD8B;
+  --amber-300: #FBBF59;
+  --amber-400: #EFA810;
+  --amber-500: #CF910A;
+  --amber-600: #A87504;
+  --amber-700: #835A01;
+  --amber-800: #604102;
+  --amber-900: #483001;
+  --amber-950: #322000;
+  --blue-50: #F0F6FE;
+  --blue-100: #D9EAFF;
+  --blue-200: #B8D7FE;
+  --blue-300: #8CBEFE;
+  --blue-400: #5BA3FE;
+  --blue-500: #3589ED;
+  --blue-600: #1A73D5;
+  --blue-700: #095CB1;
+  --blue-800: #05468A;
+  --blue-900: #053468;
+  --blue-950: #052448;
+  --shadow-5: #0000000D;
+  --shadow-10: #0000001A;
+  --shadow-15: #00000026;
+  --shadow-30: #0000004D;
+  --shadow-50: #00000080;
+  --chart-indigo-light: #3D63BE;
+  --chart-indigo-dark: #82A8FD;
+  --chart-teal-light: #047879;
+  --chart-teal-dark: #03C3C3;
+  --chart-berry-light: #A73B6D;
+  --chart-berry-dark: #EA86AF;
+  --chart-ochre-light: #936E03;
+  --chart-ochre-dark: #D0A43A;
+  --chart-moss-light: #3F7B04;
+  --chart-moss-dark: #86BD67;
+  --chart-plum-light: #8E479D;
+  --chart-plum-dark: #CF8FDE;
+
+  --space-0: 0;
+  --space-2: 2px;
+  --space-4: 4px;
+  --space-6: 6px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-20: 20px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-40: 40px;
+  --space-48: 48px;
+  --space-64: 64px;
+  --space-80: 80px;
+  --space-96: 96px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+  --radius-xl: 14px;
+  --radius-full: 9999px;
+  --size-control-sm: 32px;
+  --size-control-md: 36px;
+  --size-control-lg: 40px;
+  --size-icon-sm: 12px;
+  --size-icon: 16px;
+  --size-icon-lg: 24px;
+  --size-indicator: 16px;
+  --size-switch-width: 32px;
+  --size-switch-height: 18px;
+  --stroke-border: 1px;
+  --stroke-ring: 2px;
+  --stroke-ring-offset: 4px;
+  --opacity-disabled: 0.5;
+
+  --font-sans: "Inter Variable", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-size-display: 40px;
+  --line-height-display: 44px;
+  --font-size-h1: 30px;
+  --line-height-h1: 36px;
+  --font-size-h2: 22px;
+  --line-height-h2: 28px;
+  --font-size-h3: 17px;
+  --line-height-h3: 24px;
+  --font-size-body-lg: 16px;
+  --line-height-body-lg: 24px;
+  --font-size-body: 14px;
+  --line-height-body: 20px;
+  --font-size-small: 13px;
+  --line-height-small: 18px;
+  --font-size-label: 12px;
+  --line-height-label: 16px;
+  --font-size-data: 13px;
+  --line-height-data: 20px;
+}
+
+/* ---------- Theme jobs (Figma collections: Theme Light / Theme Dark) ---------- */
+:root {
+  --background: var(--neutral-50); /* Page canvas */
+  --card: var(--neutral-0); /* Cards, inputs */
+  --popover: var(--neutral-0); /* Menus, dropdowns */
+  --muted: var(--neutral-100); /* Quiet fills, table headers */
+  --accent: var(--neutral-100); /* Hover and selected rows (shadcn name, not the brand accent) */
+  --foreground: var(--neutral-950); /* Main text */
+  --card-foreground: var(--neutral-950); /* Text on cards */
+  --popover-foreground: var(--neutral-950); /* Text in menus */
+  --muted-foreground: var(--neutral-600); /* Secondary text */
+  --accent-foreground: var(--neutral-950); /* Text on hover rows */
+  --primary: var(--neutral-950); /* Main buttons, links */
+  --primary-foreground: var(--neutral-0); /* Label on main buttons */
+  --secondary: var(--neutral-100); /* Quiet buttons */
+  --secondary-foreground: var(--neutral-950); /* Label on quiet buttons */
+  --border: var(--neutral-200); /* Dividers, card edges */
+  --border-strong: var(--neutral-300); /* Edges of floating menus and dialogs */
+  --input: var(--neutral-500); /* Input outlines */
+  --ring: var(--neutral-950); /* Keyboard focus ring */
+  --ai: var(--ember-600); /* Ask AI buttons, AI badges */
+  --ai-foreground: var(--neutral-0); /* Label on AI fills */
+  --ai-text: var(--ember-600); /* Orange text and links in AI areas */
+  --ai-soft: var(--ember-100); /* Behind AI suggestions */
+  --ai-soft-foreground: var(--neutral-950); /* Text on AI highlight */
+  --destructive: var(--red-600); /* Delete buttons, errors */
+  --destructive-foreground: var(--neutral-0); /* Label on delete buttons */
+  --destructive-text: var(--red-600); /* Error messages */
+  --success: var(--green-600); /* Success icons, fills */
+  --success-text: var(--green-700); /* Success messages */
+  --success-soft: var(--green-50); /* Success banner fill */
+  --warning: var(--amber-400); /* Warning icons, fills */
+  --warning-foreground: var(--neutral-950); /* Label on warning fill */
+  --warning-text: var(--amber-700); /* Warning messages */
+  --warning-soft: var(--amber-50); /* Warning banner fill */
+  --info: var(--blue-600); /* Info icons, fills */
+  --info-text: var(--blue-700); /* Info messages */
+  --info-soft: var(--blue-50); /* Info banner fill */
+  --chart-1: var(--chart-indigo-light); /* Chart series 1 (Indigo) */
+  --chart-2: var(--chart-teal-light); /* Chart series 2 (Teal) */
+  --chart-3: var(--chart-berry-light); /* Chart series 3 (Berry) */
+  --chart-4: var(--chart-ochre-light); /* Chart series 4 (Ochre) */
+  --chart-5: var(--chart-moss-light); /* Chart series 5 (Moss) */
+  --chart-6: var(--chart-plum-light); /* Chart series 6 (Plum) */
+  --shadow-color: var(--shadow-10); /* Shadow colour for floating panels */
+  --shadow-color-soft: var(--shadow-5); /* Softer shadow colour (shadow-xs) */
+  --overlay: var(--shadow-50); /* Dims the page behind dialogs, sheets and drawers */
+  --sidebar: var(--neutral-100); /* Sidebar background */
+  --sidebar-foreground: var(--neutral-950); /* Text and icons in the sidebar */
+  --sidebar-primary: var(--neutral-950); /* Strong items in the sidebar (logo tile, active marker) */
+  --sidebar-primary-foreground: var(--neutral-0); /* Text on sidebar-primary */
+  --sidebar-accent: var(--neutral-200); /* Hover and active item in the sidebar */
+  --sidebar-accent-foreground: var(--neutral-950); /* Text on sidebar-accent */
+  --sidebar-border: var(--neutral-200); /* Sidebar edge and dividers */
+  --sidebar-ring: var(--neutral-950); /* Focus ring inside the sidebar */
+}
+.dark {
+  --background: var(--neutral-950);
+  --card: var(--neutral-900);
+  --popover: var(--neutral-900);
+  --muted: var(--neutral-850);
+  --accent: var(--neutral-800);
+  --foreground: var(--neutral-50);
+  --card-foreground: var(--neutral-50);
+  --popover-foreground: var(--neutral-50);
+  --muted-foreground: var(--neutral-300);
+  --accent-foreground: var(--neutral-50);
+  --primary: var(--neutral-50);
+  --primary-foreground: var(--neutral-950);
+  --secondary: var(--neutral-850);
+  --secondary-foreground: var(--neutral-50);
+  --border: var(--neutral-800);
+  --border-strong: var(--neutral-700);
+  --input: var(--neutral-500);
+  --ring: var(--neutral-50);
+  --ai: var(--ember-600);
+  --ai-foreground: var(--neutral-0);
+  --ai-text: var(--ember-300);
+  --ai-soft: var(--ember-950);
+  --ai-soft-foreground: var(--ember-100);
+  --destructive: var(--red-600);
+  --destructive-foreground: var(--neutral-0);
+  --destructive-text: var(--red-400);
+  --success: var(--green-400);
+  --success-text: var(--green-300);
+  --success-soft: var(--green-950);
+  --warning: var(--amber-400);
+  --warning-foreground: var(--neutral-950);
+  --warning-text: var(--amber-300);
+  --warning-soft: var(--amber-950);
+  --info: var(--blue-400);
+  --info-text: var(--blue-300);
+  --info-soft: var(--blue-950);
+  --chart-1: var(--chart-indigo-dark);
+  --chart-2: var(--chart-teal-dark);
+  --chart-3: var(--chart-berry-dark);
+  --chart-4: var(--chart-ochre-dark);
+  --chart-5: var(--chart-moss-dark);
+  --chart-6: var(--chart-plum-dark);
+  --shadow-color: var(--shadow-30);
+  --shadow-color-soft: var(--shadow-15);
+  --overlay: var(--shadow-50);
+  --sidebar: var(--neutral-900);
+  --sidebar-foreground: var(--neutral-50);
+  --sidebar-primary: var(--neutral-50);
+  --sidebar-primary-foreground: var(--neutral-950);
+  --sidebar-accent: var(--neutral-800);
+  --sidebar-accent-foreground: var(--neutral-50);
+  --sidebar-border: var(--neutral-800);
+  --sidebar-ring: var(--neutral-50);
+}
+
+/* ---------- Shadows (Figma effect styles) ---------- */
+:root, .dark {
+  --shadow-xs: 0 1px 2px 0 var(--shadow-color-soft);
+  --shadow-sm: 0 1px 3px 0 var(--shadow-color), 0 1px 2px -1px var(--shadow-color);
+  --shadow-md: 0 4px 6px -1px var(--shadow-color), 0 2px 4px -2px var(--shadow-color);
+  --shadow-lg: 0 10px 15px -3px var(--shadow-color), 0 4px 6px -4px var(--shadow-color);
+  --shadow-xl: 0 20px 25px -5px var(--shadow-color), 0 8px 10px -6px var(--shadow-color);
+}
+
+/* ---------- Tailwind bridge: lets classes like bg-primary, p-16, rounded-md use the tokens ---------- */
+@theme inline {
+  --spacing: 1px; /* so p-16 means 16px, matching the space-16 token */
+  --color-background: var(--background);
+  --color-card: var(--card);
+  --color-popover: var(--popover);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-foreground: var(--foreground);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ai: var(--ai);
+  --color-ai-foreground: var(--ai-foreground);
+  --color-ai-text: var(--ai-text);
+  --color-ai-soft: var(--ai-soft);
+  --color-ai-soft-foreground: var(--ai-soft-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-destructive-text: var(--destructive-text);
+  --color-success: var(--success);
+  --color-success-text: var(--success-text);
+  --color-success-soft: var(--success-soft);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-warning-text: var(--warning-text);
+  --color-warning-soft: var(--warning-soft);
+  --color-info: var(--info);
+  --color-info-text: var(--info-text);
+  --color-info-soft: var(--info-soft);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-chart-6: var(--chart-6);
+  --color-shadow-color: var(--shadow-color);
+  --color-shadow-color-soft: var(--shadow-color-soft);
+  --color-overlay: var(--overlay);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --spacing-0: var(--space-0);
+  --spacing-2: var(--space-2);
+  --spacing-4: var(--space-4);
+  --spacing-6: var(--space-6);
+  --spacing-8: var(--space-8);
+  --spacing-12: var(--space-12);
+  --spacing-16: var(--space-16);
+  --spacing-20: var(--space-20);
+  --spacing-24: var(--space-24);
+  --spacing-32: var(--space-32);
+  --spacing-40: var(--space-40);
+  --spacing-48: var(--space-48);
+  --spacing-64: var(--space-64);
+  --spacing-80: var(--space-80);
+  --spacing-96: var(--space-96);
+  --spacing-control-sm: var(--size-control-sm);
+  --spacing-control-md: var(--size-control-md);
+  --spacing-control-lg: var(--size-control-lg);
+  --spacing-icon-sm: var(--size-icon-sm);
+  --spacing-icon: var(--size-icon);
+  --spacing-icon-lg: var(--size-icon-lg);
+  --spacing-indicator: var(--size-indicator);
+  --spacing-switch-width: var(--size-switch-width);
+  --spacing-switch-height: var(--size-switch-height);
+}
+
+/* ---------- Text styles (Figma text styles) ---------- */
+@source inline("type-display type-h1 type-h2 type-h3 type-body-large type-body type-body-strong type-small type-label type-data"); /* always include every text style */
+@utility type-display {
+  font-family: var(--font-sans);
+  font-weight: var(--font-weight-regular);
+  font-size: var(--font-size-display);
+  line-height: var(--line-height-display);
+  letter-spacing: -0.03em;
+}
+@utility type-h1 {
+  font-family: var(--font-sans);
+  font-weight: var(--font-weight-regular);
+  font-size: var(--font-size-h1);
+  line-height: var(--line-height-h1);
+  letter-spacing: -0.025em;
+}
+@utility type-h2 {
+  font-family: var(--font-sans);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-h2);
+  line-height: var(--line-height-h2);
+  letter-spacing: -0.015em;
+}
+@utility type-h3 {
+  font-family: var(--font-sans);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-h3);
+  line-height: var(--line-height-h3);
+  letter-spacing: -0.01em;
+}
+@utility type-body-large {
+  font-family: var(--font-sans);
+  font-weight: var(--font-weight-regular);
+  font-size: var(--font-size-body-lg);
+  line-height: var(--line-height-body-lg);
+  letter-spacing: 0em;
+}
+@utility type-body {
+  font-family: var(--font-sans);
+  font-weight: var(--font-weight-regular);
+  font-size: var(--font-size-body);
+  line-height: var(--line-height-body);
+  letter-spacing: 0em;
+}
+@utility type-body-strong {
+  font-family: var(--font-sans);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-body);
+  line-height: var(--line-height-body);
+  letter-spacing: 0em;
+}
+@utility type-small {
+  font-family: var(--font-sans);
+  font-weight: var(--font-weight-regular);
+  font-size: var(--font-size-small);
+  line-height: var(--line-height-small);
+  letter-spacing: 0em;
+}
+@utility type-label {
+  font-family: var(--font-mono);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-label);
+  line-height: var(--line-height-label);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+@utility type-data {
+  font-family: var(--font-mono);
+  font-weight: var(--font-weight-regular);
+  font-size: var(--font-size-data);
+  line-height: var(--line-height-data);
+  letter-spacing: 0em;
+}
