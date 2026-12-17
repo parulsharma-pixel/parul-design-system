@@ -10,8 +10,11 @@ Figma variables  ⇄  tokens.json  →  scripts/build-tokens.mjs  →  src/style
 
 ## The loop
 
-1. **Change the design.** Either edit the foundations with Claude, or (once the
-   plugin's *Export tokens* command lands) change variables in Figma and export.
+1. **Change the design in Figma**, then run *Plugins › Development › Design
+   System Foundations Builder › ⇪ Export tokens (for code)*. The panel lists
+   every change compared with the code; click *Download tokens.json* and move
+   the file into the *Design System* folder. (Changes made with Claude to the
+   foundations files produce a new `tokens.json` directly.)
 2. **Say "sync".** Claude copies the new `tokens.json` into this repository,
    runs `npm run tokens`, checks the preview page, and opens a pull request
    (a "change request") with before/after screenshots.
