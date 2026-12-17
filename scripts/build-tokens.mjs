@@ -6,6 +6,9 @@
 import { readFileSync, writeFileSync } from "node:fs";
 
 const t = JSON.parse(readFileSync(new URL("../tokens/tokens.json", import.meta.url), "utf8"));
+// Old names kept working for one more edition (see docs/VERSIONING.md). Edited by hand, never by the Figma export.
+const deprecated = JSON.parse(readFileSync(new URL("../tokens/deprecated.json", import.meta.url), "utf8")).tokens;
+const version = JSON.parse(readFileSync(new URL("../package.json", import.meta.url), "utf8")).version;
 const out = [];
 const line = (s = "") => out.push(s);
 const px = (n) => (n === 0 ? "0" : `${n}px`);
@@ -63,10 +66,26 @@ for (const [name, layers] of t.shadows) {
 line("}");
 line();
 
+// ---------- Deprecated names: the old name points at the new one ----------
+const major = (v) => Number(String(v).split(".")[0]);
+const jobNames = new Set(t.theme.map((j) => j.name));
+if (deprecated.length) {
+  line("/* ---------- Deprecated names (tokens/deprecated.json). Still work, but switch to the new name. ---------- */");
+  line(":root {");
+  for (const d of deprecated) {
+    if (jobNames.has(d.old)) throw new Error(`deprecated.json: "${d.old}" is still a real token. Remove it from deprecated.json or rename it in Figma first.`);
+    if (major(version) >= major(d.removeIn)) throw new Error(`deprecated.json: "${d.old}" was due for removal in ${d.removeIn}. Delete it now (this is version ${version}).`);
+    line(`  --${d.old}: var(--${d.new}); /* DEPRECATED since ${d.since}: use ${d.new}. Removed in ${d.removeIn}. */`);
+  }
+  line("}");
+  line();
+}
+
 line("/* ---------- Tailwind bridge: lets classes like bg-primary, p-16, rounded-md use the tokens ---------- */");
 line("@theme inline {");
 line("  --spacing: 1px; /* so p-16 means 16px, matching the space-16 token */");
 for (const j of t.theme) line(`  --color-${j.name}: var(--${j.name});`);
+for (const d of deprecated) if (jobNames.has(d.new)) line(`  --color-${d.old}: var(--${d.new}); /* deprecated */`);
 for (const [n] of t.space) line(`  --spacing-${n}: var(--space-${n});`);
 for (const [n] of t.size) line(`  --spacing-${n}: var(--size-${n});`);
 // radius-*, shadow-*, font-sans and font-mono already share Tailwind's names,
@@ -90,4 +109,5 @@ for (const [name, font, weight, , , ls, upper, key] of t.type) {
 }
 
 writeFileSync(new URL("../src/styles/tokens.css", import.meta.url), out.join("\n") + "\n");
-console.log(`tokens.css written: ${t.theme.length} colour jobs, ${t.type.length} text styles.`);
+console.log(`tokens.css written: ${t.theme.length} colour jobs, ${t.type.length} text styles${deprecated.length ? `, ${deprecated.length} deprecated names` : ""}.`);
+for (const d of deprecated) console.warn(`  ! "${d.old}" is deprecated since ${d.since}: use "${d.new}". It will be removed in ${d.removeIn}.`);

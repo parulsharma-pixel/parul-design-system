@@ -1,6 +1,6 @@
-# Publishes the preview page to https://parulsharma-pixel.github.io/parul-design-system/
+# Publishes the docs site to https://parulsharma-pixel.github.io/parul-design-system/
 # every time a change lands on main.
-name: Preview page
+name: Docs site
 
 on:
   push:
