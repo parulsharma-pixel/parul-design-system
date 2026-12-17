@@ -1,4 +1,4 @@
-# Checks every change request: tokens build, code compiles, preview page builds.
+# Checks every change request: tokens build, code compiles, docs site builds.
 name: Check
 
 on:

@@ -4,7 +4,7 @@ A personal-brand design system built in Figma and connected to code.
 It uses [shadcn/ui](https://ui.shadcn.com) as the reference for components and
 token names, dressed in Parul's own colours, type and spacing.
 
-**Live preview:** https://parulsharma-pixel.github.io/parul-design-system/
+**Docs site:** https://parulsharma-pixel.github.io/parul-design-system/ · **Edition:** 1.0.0 ([changelog](CHANGELOG.md), [how changes work](docs/VERSIONING.md))
 
 ## What's inside
 
@@ -13,10 +13,13 @@ token names, dressed in Parul's own colours, type and spacing.
 | `tokens/tokens.json` | The design decisions, exported from Figma variables. The single source of truth. |
 | `scripts/build-tokens.mjs` | Turns `tokens.json` into CSS variables (`src/styles/tokens.css`). |
 | `src/components/ui/` | The components, shadcn-style, themed only with tokens. |
-| `src/preview/` | The preview page: every component in Light and Dark. |
+| `tokens/deprecated.json` | Old token names kept working for one more edition. Edited by hand. |
+| `src/docs/` | The docs site: a page per component with live examples, Do's and Don'ts and accessibility notes. `content.ts` holds the words. |
+| `CHANGELOG.md` | What changed in each edition, in plain words. |
+| `docs/VERSIONING.md` | Version numbers, what counts as breaking, and how old names are retired. |
 | `docs/SYNC.md` | How a Figma change reaches code. |
 
-## Components (v0.2)
+## Components (1.0.0)
 
 All 53 components from the Figma file, shadcn/ui-style, themed only with tokens:
 
@@ -33,8 +36,8 @@ Toast (Sonner) · Toggle · Toggle group · Tooltip
 
 ```bash
 npm install
-npm run dev      # preview page at http://localhost:5173
-npm run build    # rebuild tokens and the preview page
+npm run dev      # docs site at http://localhost:5173
+npm run build    # rebuild tokens and the docs site
 ```
 
 ```tsx

@@ -1,0 +1,4 @@
+{
+  "about": "Old token names that still work for one more edition. See docs/VERSIONING.md. Example entry: { \"old\": \"brand\", \"new\": \"primary\", \"since\": \"1.1.0\", \"removeIn\": \"2.0.0\" }",
+  "tokens": []
+}

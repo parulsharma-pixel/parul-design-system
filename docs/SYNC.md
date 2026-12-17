@@ -5,7 +5,7 @@ It holds every primitive colour, colour job (Light and Dark), space, radius,
 size, stroke, opacity, shadow and text style.
 
 ```
-Figma variables  ⇄  tokens.json  →  scripts/build-tokens.mjs  →  src/styles/tokens.css  →  components + preview page
+Figma variables  ⇄  tokens.json  →  scripts/build-tokens.mjs  →  src/styles/tokens.css  →  components + docs site
 ```
 
 ## The loop
@@ -16,10 +16,13 @@ Figma variables  ⇄  tokens.json  →  scripts/build-tokens.mjs  →  src/style
    the file into the *Design System* folder. (Changes made with Claude to the
    foundations files produce a new `tokens.json` directly.)
 2. **Say "sync".** Claude copies the new `tokens.json` into this repository,
-   runs `npm run tokens`, checks the preview page, and opens a pull request
-   (a "change request") with before/after screenshots.
+   runs `npm run tokens`, checks the docs site, and opens a pull request
+   (a "change request") with before/after screenshots, and adds a line under
+   **Unreleased** in `CHANGELOG.md`.
 3. **Approve.** Parul reviews the screenshots and clicks *Merge* on GitHub.
-4. **Live.** The preview page republishes itself within about two minutes.
+4. **Live.** The docs site republishes itself within about two minutes.
+5. **Release.** When a few changes have built up, say "release". See
+   [How changes work](VERSIONING.md).
 
 ## Rules
 
