@@ -16,11 +16,18 @@ token names, dressed in Parul's own colours, type and spacing.
 | `src/preview/` | The preview page: every component in Light and Dark. |
 | `docs/SYNC.md` | How a Figma change reaches code. |
 
-## Components (v0.1)
+## Components (v0.2)
 
-Button · Input · Field · Label · Checkbox · Badge · Card · Alert · Select ·
-Switch · Tabs · Dialog · Tooltip. The other ~37 components from Figma follow in
-batches.
+All 53 components from the Figma file, shadcn/ui-style, themed only with tokens:
+
+Accordion · Alert · Alert dialog · Aspect ratio · Avatar · Badge · Breadcrumb ·
+Button · Button group · Calendar · Card · Carousel · Chart · Checkbox ·
+Collapsible · Combobox · Command · Context menu · Date picker · Dialog · Drawer ·
+Dropdown menu · Empty · Field · Hover card · Input · Input group · Input OTP ·
+Item · Kbd · Label · Menubar · Navigation menu · Pagination · Popover ·
+Progress · Radio group · Resizable · Scroll area · Select · Separator · Sheet ·
+Sidebar · Skeleton · Slider · Spinner · Switch · Table · Tabs · Textarea ·
+Toast (Sonner) · Toggle · Toggle group · Tooltip
 
 ## Using it
 
