@@ -7,29 +7,12 @@ import {
   Field, FieldDescription, FieldError, FieldGroup, FieldLabel, Input, Label, Select, SelectContent, SelectGroup, SelectItem,
   SelectLabel, SelectTrigger, SelectValue, Switch, Tabs, TabsContent, TabsList, TabsTrigger, Tooltip, TooltipContent, TooltipTrigger,
 } from "@/index";
+import { Section, Row, slug } from "@/preview/layout";
+import { MORE_SECTIONS, MoreSections } from "@/preview/More";
+import { Toaster } from "@/components/ui/sonner";
 
-const SECTIONS = ["Colour jobs", "Typography", "Button", "Input & Field", "Checkbox", "Badge", "Card", "Alert", "Select", "Switch", "Tabs", "Dialog", "Tooltip"];
-const slug = (s: string) => s.toLowerCase().replace(/[^a-z]+/g, "-");
-
-function Section({ title, note, children }: { title: string; note: string; children: React.ReactNode }) {
-  return (
-    <section id={slug(title)} className="scroll-mt-80 border-b border-border py-48">
-      <h2 className="type-h2">{title}</h2>
-      <p className="mt-4 mb-24 max-w-[640px] type-body text-muted-foreground">{note}</p>
-      {children}
-    </section>
-  );
-}
-
-function Row({ label, children }: { label?: string; children: React.ReactNode }) {
-  return (
-    <div className="mb-16">
-      {label && <div className="mb-8 type-label text-muted-foreground">{label}</div>}
-      <div className="flex flex-wrap items-center gap-12">{children}</div>
-    </div>
-  );
-}
-
+const CORE_SECTIONS = ["Colour jobs", "Typography", "Button", "Input & Field", "Checkbox", "Badge", "Card", "Alert", "Select", "Switch", "Tabs", "Dialog", "Tooltip"];
+const SECTIONS = [...CORE_SECTIONS, ...MORE_SECTIONS];
 export function App() {
   const [dark, setDark] = useState(() => new URLSearchParams(location.search).get("theme") === "dark");
   useEffect(() => {
@@ -40,11 +23,12 @@ export function App() {
 
   return (
     <div className="min-h-screen">
+      <Toaster />
       <header className="sticky top-0 z-40 border-b border-border bg-background/90 backdrop-blur">
         <div className="mx-auto flex h-64 max-w-[1120px] items-center justify-between px-24">
           <div className="flex items-center gap-12">
             <span className="type-h3">Parul's Design System</span>
-            <Badge variant="outline">v0.1 · preview</Badge>
+            <Badge variant="outline">v0.2 · preview</Badge>
           </div>
           <Button variant="outline" size="sm" onClick={() => setDark((d) => !d)}>
             {dark ? <SunIcon /> : <MoonIcon />}
@@ -54,7 +38,7 @@ export function App() {
       </header>
 
       <div className="mx-auto flex max-w-[1120px] gap-48 px-24">
-        <nav className="sticky top-64 hidden h-fit w-[180px] shrink-0 flex-col gap-2 py-48 md:flex">
+        <nav className="sticky top-64 hidden h-[calc(100vh-64px)] w-[180px] shrink-0 flex-col gap-2 overflow-y-auto py-48 md:flex">
           {SECTIONS.map((s) => (
             <a key={s} href={`#${slug(s)}`} className="rounded-md px-8 py-6 type-body text-muted-foreground hover:bg-accent hover:text-accent-foreground">
               {s}
@@ -288,6 +272,8 @@ export function App() {
               </Tooltip>
             </Row>
           </Section>
+
+          <MoreSections />
 
           <footer className="py-48 type-small text-muted-foreground">Parul's Design System · built from Figma variables · shadcn/ui as reference</footer>
         </main>
