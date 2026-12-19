@@ -1,5 +1,15 @@
 import { clsx, type ClassValue } from "clsx";
-import { twMerge } from "tailwind-merge";
+import { extendTailwindMerge } from "tailwind-merge";
+
+// Teach the class merger about our text styles, so className="type-h2" on a CardTitle
+// replaces its default type-h3 instead of both fighting.
+const twMerge = extendTailwindMerge<"type-style">({
+  extend: {
+    classGroups: {
+      "type-style": [{ type: ["display", "h1", "h2", "h3", "body-large", "body", "body-strong", "small", "label", "data"] }],
+    },
+  },
+});
 
 export function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs));
